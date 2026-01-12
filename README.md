@@ -1,1 +1,9 @@
 # Write-a-Python-program-for-binary-search.
+import re
+ip = "216.08.094.196"
+string = re.sub('\.[0]*', '.', ip)
+print(string)
+
+OUTPUT:
+
+216.8.94.196
